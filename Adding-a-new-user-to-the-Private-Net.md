@@ -19,7 +19,13 @@ Create new data directory for NEW_USER within eth-private-net directory
 cd ~/PATH/eth-private-net
 geth --datadir ./NEW_USER init ./genesis.json\n
 ```
-geth stores NEW_USER's keystore in a different directory: ~/Library/Ethereum
+geth stores NEW_USER's keystore in a different directory: ~/Library/Ethereum/keystore
 ```
 cp ~/Library/Ethereum/keystore/UTC--DATE_TIME_GROUP--NEW_ADDRESS ~/PATH/eth-private-net/NEW_USER/keystore
 ``` 
+Now create a .log file and history file for NEW_USER
+```
+cd ~/PATH/eth-private-net/NEW_USER
+touch console.log
+touch history
+```
